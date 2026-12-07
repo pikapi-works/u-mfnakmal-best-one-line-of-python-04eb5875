@@ -1,0 +1,1 @@
+print({k:[r[k] for r in [{"a":1,"b":2},{"a":3,"b":4}]] for k in ("a","b")})
